@@ -66,7 +66,6 @@ The main objective of this project is to predict the survival of passengers on t
 
 6. **Predictions:**  
    The model predicts survival (1 = Survived, 0 = Did Not Survive) based on passenger details.
-
 ---
 
 ## 📈 Results
