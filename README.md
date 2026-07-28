@@ -28,7 +28,6 @@ The main objective of this project is to predict the survival of passengers on t
 - Embarked Port
 
 ---
-
 ## ⚙️ Technologies Used
 
 - **Python 3**
@@ -85,7 +84,6 @@ Titanic_Survival_Project/
 ├── README.md # Project documentation
 ├── data/ # Titanic dataset (optional)
 └── models/ # Saved models (if any)
-
 
 ---
 
